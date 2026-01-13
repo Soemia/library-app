@@ -1,0 +1,12 @@
+libreria-app/
+├── public/              → file statici (es. index.html, immagini)
+├── src/                 → codice sorgente
+│   ├── components/      → componenti riutilizzabili (es. Map, Navbar)
+│   ├── pages/           → pagine principali (es. Home, DettaglioLibro)
+│   ├── services/        → funzioni per API o accesso a dati
+│   ├── utils/           → funzioni utili comuni
+│   └── App.js           → componente principale
+├── .gitignore
+├── package.json         → dipendenze e script
+├── README.md
+└── LICENSE
